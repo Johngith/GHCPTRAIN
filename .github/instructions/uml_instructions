@@ -1,0 +1,21 @@
+The requirements for creating the UML diagram can be provided as plain text, text within the file, as a source code or as a predefined template like below 
+
+Create a UML diagram based on the following:
+
+Diagram Type (optional):
+[Specify if known, else leave blank]
+
+System / Feature:
+[Describe system or feature]
+
+Actors / Users:
+[List actors]
+
+Process / Flow:
+[Step-by-step interaction or workflow]
+
+Entities / Data (for class diagrams):
+[Optional]
+
+Additional Notes:
+[Optional constraints or details]

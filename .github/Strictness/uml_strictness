@@ -1,0 +1,7 @@
+Rules:
+- Always generate valid PlantUML syntax
+- Use appropriate UML keywords (actor, participant, class, etc.)
+- Ensure naming consistency across elements
+- Avoid duplication of entities
+- Keep diagrams minimal but complete
+- If the diagram becomes too complex, suggest splitting into multiple diagrams

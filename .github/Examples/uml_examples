@@ -1,0 +1,37 @@
+Example:
+
+Input:
+
+System / Feature:
+Online food delivery order placement
+
+Actors:
+Customer, Restaurant, Payment Gateway
+
+Process / Flow:
+1. Customer selects items and places order
+2. System sends order to restaurant
+3. Restaurant confirms availability
+4. Customer makes payment
+5. Payment gateway processes payment
+6. Order confirmation sent to customer
+
+Output:
+
+Diagram Type: Sequence Diagram
+
+```plantuml
+@startuml
+actor Customer
+participant System
+participant Restaurant
+participant "Payment Gateway" as PG
+
+Customer -> System: Select items & place order
+System -> Restaurant: Send order details
+Restaurant --> System: Confirm availability
+System -> Customer: Request payment
+Customer -> PG: Make payment
+PG --> System: Payment status
+System -> Customer: Order confirmation
+@enduml
